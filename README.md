@@ -1,11 +1,23 @@
-<div align="center">
+# Image Noise Removal System (DSC4019)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+**Student:** Rahul V Patil | **Registration No:** 20262DSC0001 | **University:** Presidency University
 
-  <h1>Built with AI Studio</h2>
+Kaggle Dataset: https://www.kaggle.com/datasets/tarunpathak/natural-images-with-synthetic-noise
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Quick Start
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+```bash
+# 1. Start full-stack Web Studio (Frontend + Express API)
+npm install
+npm run dev
 
-</div>
+# 2. Download full Kaggle dataset directly into dataset/Image_Noise_Removal_System.zip
+python3 scripts/fetch_kaggle_dataset.py
+
+# 3. Run Jupyter Notebook
+pip install -r requirements.txt
+jupyter notebook Image_Noise_Removal_System_DSC_4019.ipynb
+
+# 4. Open offline standalone Web Studio
+python3 -m http.server 8080 --directory web
+```

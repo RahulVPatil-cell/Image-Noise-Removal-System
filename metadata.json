@@ -1,0 +1,6 @@
+{
+  "name": "Image Noise Removal System",
+  "description": "DSC4019 Digital Image Processing mini-project studio by Rahul V Patil (20262DSC0001), Presidency University. Interactive 3D PCA feature explorer, client-side denoising solver, model inspector, analytics dashboard, and downloadable academic deliverables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
